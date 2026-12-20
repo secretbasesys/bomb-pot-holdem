@@ -42,7 +42,14 @@
 | **엔진 스트레스 + 유물/금고 효과 + AI 성향 + 데일리 시드** (`tools/sim_test.py`) | **PASS** — 무작위 유물 조합 96시드 **648핸드** 예외 0·NaN 0·음수 스택 0(스테이지 클리어 15·라운드 승 6·실패 40·데일리 완료 29·부활 1), **유물·금고 효과 23/23 정확 수치 검증**, 성향별 레이즈율 루키 0.19 < 샤크 0.45 < 매버릭 0.74, 같은 날짜 같은 딜·다른 날짜 다른 딜 |
 | **실입력 E2E 5해상도** (`tools/qa.py`, 해상도별 개별 실행) | **450/450** — 320×568 · 360×640 · 390×844 · 844×390(CDP 실터치), 1280×800(실마우스) 각 90/90. 타이틀→딜→탭 버리기→체크/½팟/팟 레이즈→콜/폴드→SCOOP(로열 플러시)→올인 런아웃→스테이지 클리어→결과→유물 3택→스테이지 2→상대 스쿱 패배→재도전→일시정지→금고 구매/스킨→도감→오늘의 봄 팟 12핸드→무한 러시 2라운드→새로고침 저장 유지. **콘솔 에러 0 · HTTP ≥400 0 · 가로 오버플로 0 · 요소 겹침 0 · 60fps** |
 | **추가 UI 검증** (`tools/extra_check.py`) | **9/9** — 리롤 3토큰·Lv3 4택 그리드, 치명타 블러프 배너(+420), 캠페인 새로 시작 |
-| **라이브 스모크** (`tools/live_smoke.py`, 배포 후 실서버) | 결과는 배포 보고 참조 (`live_smoke.json`) |
+| **라이브 스모크** (`tools/live_smoke.py`, 배포 후 실서버) | **18/18** — 타이틀·키아트 인라인·캠페인 딜(3장·3/3보드)·탭 버리기→플랍·SCOOP(로열 플러시)·배너·스테이지 클리어 결과·유물 3택·스테이지 2·진행 저장·금고 5×4·도감 9/5/27/22·새로고침 이어하기·오늘의 봄 팟 팝업·60fps·가로 오버플로 0·콘솔 에러 0·실패 요청 0 (`live_smoke.json`) |
+
+## 배포
+
+- 라이브: **https://secretbasesys.github.io/bomb-pot-holdem/** (HTTP 200) — 저장소 `secretbasesys/bomb-pot-holdem` (public, `main`, Pages root·HTTPS)
+- 라이브 md5 `081e8601377cf067aa1bb2c118c83359` = `work/bomb-pot-holdem/index.html` = `repo/index.html` = `/workspace/downloads/bomb-pot-holdem.html` (4자 일치, 916,483 B)
+- 아케이드 허브: `games.json` 맨 위 `bomb-pot-holdem` v1.0.0 `NEW`(총 32종), `thumbs/bomb-pot-holdem.webp` 960×540(30 KB), 이전 `volt-pinball` NEW 해제
+- 라이브 기준 대표 스크린샷: `shots/v100/v100_01_title.png` · `v100_02_discard.png` · `v100_03_scoop.png` · `v100_04_result.png` (추가 `v100_05_draft`~`v100_10_thumb_raw`, `v100_hub.png`, 해상도별 `{W}x{H}_*.png`)
 
 ## 파일
 
