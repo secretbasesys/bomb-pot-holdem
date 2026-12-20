@@ -49,14 +49,14 @@
 | **엔진 스트레스 + 유물/금고 효과 + AI 성향 + 데일리 시드** (`tools/sim_test.py`) | **PASS** — 무작위 유물 조합 96시드 **648핸드** 예외 0·NaN 0·음수 스택 0(스테이지 클리어 15·라운드 승 6·실패 40·데일리 완료 29·부활 1), **유물·금고 효과 23/23 정확 수치 검증**, 성향별 레이즈율 루키 0.19 < 샤크 0.45 < 매버릭 0.74, 같은 날짜 같은 딜·다른 날짜 다른 딜 — v1.1.0 재통과 |
 | **실입력 E2E 5해상도** (`tools/qa.py`, 해상도별 개별 실행) | **600/600** — 320×568 · 360×640 · 390×844 · 844×390(CDP 실터치), 1280×800(실마우스) 각 120/120. 기존 90항목 전부 유지 + **v1.1.0 신규 30항목**: 쇼다운 A/B 5장 하이라이트(3보드+2홀·2장 dim)·SCOOP 골드 8장·팝 업(transform)·라이벌 대사(스쿱/레이즈/폴드/올인, 1.4초 후 숨김)·칩 비행(베팅→POT, 정산 POT→승자, 폴드 POT→라이벌)·POT 바운스·드로우 힌트 태그(플러시 드로우/수티드/커넥터/포켓/sameAll 문구/카드당 2개)·유물 미니 뱃지 3종·탭 설명 팝오버·바깥 탭 닫기·휴지통 +500/4장 플러시/올인 불꽃 +35% 발동·뱃지 3종 스파클·발동 내역 라벨·4장 플러시 승리 보드와 라이벌 4장 플러시 패배 보드 하이라이트. **콘솔 에러 0 · HTTP ≥400 0 · 가로 오버플로 0 · 요소 겹침 0(유물 바 포함) · 60fps** |
 | **추가 UI 검증** (`tools/extra_check.py`) | **9/9** — 리롤 3토큰·Lv3 4택 그리드, 치명타 블러프 배너(+420), 캠페인 새로 시작 |
-| **라이브 스모크** (`tools/live_smoke.py`, 배포 후 실서버) | **31/31** — 타이틀·버전 1.1.0·키아트 인라인·캠페인 딜·버리기 힌트(3장 동일 족보 수티드)·SCOOP 쇼다운 5장 하이라이트/골드 8장/라이벌 대사/정산 칩·배너·스테이지 클리어·유물 3택·스테이지 2 유물 바·진행 저장·금고 5×4·도감 9/5/27/22·새로고침 이어하기·오늘의 봄 팟 팝업·유물 미니 뱃지 3종·탭 설명·휴지통 +500·4장 플러시+올인 불꽃 +35% 쇼다운·하이라이트·정산 칩·라이벌 레이즈 대사+칩·1.4초 숨김·60fps·가로 오버플로 0·콘솔 에러 0·실패 요청 0 (`live_smoke.json`) |
+| **라이브 스모크** (`tools/live_smoke.py`, 배포 후 실서버) | **33/33** — 타이틀·버전 1.1.0·키아트 인라인·캠페인 딜·버리기 힌트(3장 동일 족보 수티드)·SCOOP 쇼다운 5장 하이라이트/골드 8장/라이벌 대사/정산 칩·배너·스테이지 클리어·유물 3택·스테이지 2 유물 바·진행 저장·금고 5×4·도감 9/5/27/22·새로고침 이어하기·오늘의 봄 팟 팝업·유물 미니 뱃지 3종·탭 설명 팝오버·휴지통 +500·4장 플러시+올인 불꽃 +35% 쇼다운·하이라이트·정산 칩·라이벌 레이즈 대사+칩·1.4초 숨김·60fps·가로 오버플로 0·콘솔 에러 0·실패 요청 0 (`live_smoke.json`) |
 
 ## 배포
 
 - 라이브: **https://secretbasesys.github.io/bomb-pot-holdem/** (HTTP 200) — 저장소 `secretbasesys/bomb-pot-holdem` (public, `main`, Pages root·HTTPS)
 - 라이브 md5 `3aede93462ca29bed8b6391c1e64891b` = `work/bomb-pot-holdem/index.html` = `repo/index.html` = `/workspace/downloads/bomb-pot-holdem.html` (4자 일치, 954,274 B)
 - 아케이드 허브: `games.json` 맨 위 `bomb-pot-holdem` v1.1.0 `NEW`(총 32종), `thumbs/bomb-pot-holdem.webp` 960×540, 이전 `volt-pinball` NEW 해제 유지
-- 라이브 기준 대표 스크린샷: `shots/v110/v110_01_title.png` · `v110_02_discard_hints.png` · `v110_03_scoop_highlight.png` · `v110_04_result.png` · `v110_06_stage2_relicbar.png` · `v110_11_relic_fire_showdown.png` · `v110_12_rival_talk.png` (추가 `v110_05_draft`~`v110_13_thumb_raw`, 해상도별 `shots/v110/{W}x{H}_*.png`)
+- 라이브 기준 대표 스크린샷: `shots/v110/v110_01_title.png` · `v110_02_discard_hints.png` · `v110_03_scoop_highlight.png` · `v110_04_result.png` · `v110_06_stage2_relicbar.png` · `v110_11_relic_fire_showdown.png` · `v110_12_rival_talk.png` (추가 `v110_05_draft`~`v110_13_thumb_raw`, `v110_14_hub.png`, 해상도별 `shots/v110/{W}x{H}_*.png`)
 
 ## 파일
 
