@@ -60,10 +60,10 @@
 
 ## 배포
 
-- 라이브: **https://secretbasesys.github.io/bomb-pot-holdem/** (HTTP 200) — 저장소 `secretbasesys/bomb-pot-holdem` (public, `main`, Pages root·HTTPS), 최신 커밋 `0348d2b` + docs
+- 라이브: **https://secretbasesys.github.io/bomb-pot-holdem/** (HTTP 200) — 저장소 `secretbasesys/bomb-pot-holdem` (public, `main`, Pages root·HTTPS), 최신 커밋 `5ff7dc8`(docs) · `0348d2b`(코드)
 - 라이브 md5 `8972b3bffdbbfb857578a301e3fa48cd` = `work/bomb-pot-holdem/index.html` = `repo/index.html` = `/workspace/downloads/bomb-pot-holdem.html` (4자 일치, 970,549 B)
 - 아케이드 허브: `games.json` 맨 위 `bomb-pot-holdem` **v1.2.0** `NEW`(총 32종), `thumbs/bomb-pot-holdem.webp` 960×540, 이전 `volt-pinball` NEW 해제 유지
-- 라이브 기준 대표 스크린샷 (`shots/v120/`): **`v120_03_scoop_compare.png`**(쇼다운 나 vs 상대 족보 대조·SCOOP) · **`v120_13_super_bomb.png`**(SUPER BOMB POT 시작 배너·HUD 뱃지·POT 하우스 +200) · **`v120_14_super_scoop.png`**(SUPER 핸드 SCOOP 600×1.5=900) · **`v120_15_super_preview.png`**(핸드 9 종료 배너의 핸드 10 SUPER 예고) · **`v120_16_super_hand10.png`**(핸드 10 앤티 300·보너스 +300·팟 900) · **`v120_17_compare_rival_win.png`**(상대 SCOOP 패배 비교) (추가 `v120_01_title.png`~`v120_12_rival_talk.png`·`v120_18_thumb_raw.png`, 해상도별 `shots/v120/{W}x{H}_*.png` — QA 5해상도 스크린샷 포함 총 163장)
+- 라이브 기준 대표 스크린샷 (`shots/v120/`): **`v120_03_scoop_compare.png`**(쇼다운 나 vs 상대 족보 대조·SCOOP) · **`v120_13_super_bomb.png`**(SUPER BOMB POT 시작 배너·HUD 뱃지·POT 하우스 +200) · **`v120_14_super_scoop.png`**(SUPER 핸드 SCOOP 600×1.5=900) · **`v120_15_super_preview.png`**(핸드 9 종료 배너의 핸드 10 SUPER 예고) · **`v120_16_super_hand10.png`**(핸드 10 앤티 300·보너스 +300·팟 900) · **`v120_17_compare_rival_win.png`**(상대 SCOOP 패배 비교) (추가 `v120_01_title.png`~`v120_12_rival_talk.png`·`v120_18_thumb_raw.png`·`v120_19_hub.png`(라이브 허브 v1.2.0 카드), 해상도별 `shots/v120/{W}x{H}_*.png` — QA 5해상도 스크린샷 포함 총 164장)
 
 ## 파일
 
