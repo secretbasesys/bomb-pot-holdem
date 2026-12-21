@@ -56,14 +56,14 @@
 | **AI 리버 대응 분포 조사** (`tools/ai_survey.py`, 150핸드/성향) | 위 RESEARCH §7-3 표 — 루키 ½팟 2%/팟 21%/올인급 56% · 샤크 5%/37%/67% · 매버릭 11%/35%·레이즈 72%·스쿱 잼 71% · 퀸 32%·47%·52% · 챔피언 30%·59%·레이즈 49%·잼 55%; 세미블러프 턴 베팅률 매버릭 17.3%·챔피언 12.0% vs 루키·샤크 2.0% |
 | **실입력 E2E 5해상도** (`tools/qa.py`, 해상도별 개별 실행) | **695/695** — 320×568 · 360×640 · 390×844 · 844×390(CDP 실터치), 1280×800(실마우스) 각 **139/139**. 기존 120항목 전부 유지(쇼다운 보드 라벨 문구만 새 대조 형식으로 갱신) + **v1.2.0 신규 19항목**: 쇼다운 `나 로열 플러시 vs 하이카드 상대` / `나 트립스 vs 원페어 상대` 텍스트·승자 네온(text-shadow+A 라임/B 마젠타)·진 쪽 회색·A/B 태그·POT 50% 숨김·클립 0(양 보드) · 상대 SCOOP 패배 보드의 상대 쪽 승리 강조 · 핸드 4 HUD `다음 핸드 SUPER` 예고 · 핸드 5 SUPER(앤티 200·보너스 +200·팟 600·스택 1600) · HUD 뱃지+시작 배너 `SUPER BOMB POT! · 하우스 보너스 +200` · POT `하우스 +200` · 2초 후 배너 소멸·뱃지 유지 · SUPER SCOOP 600×1.5=900 · 핸드 9 종료 배너 예고 `다음 핸드 SUPER BOMB POT · 하우스 보너스 +300` · 10핸드 앤티 300/+300/팟 900 · AI 리버 표본 3항목(폴드·레이즈·잼). **콘솔 에러 0 · HTTP ≥400 0 · 가로 오버플로 0 · 요소 겹침 0 · 60fps** |
 | **추가 UI 검증** (`tools/extra_check.py`) | **9/9** — 리롤 3토큰·Lv3 4택 그리드, 치명타 블러프 배너(+420), 캠페인 새로 시작 |
-| **라이브 스모크** (`tools/live_smoke.py`, 배포 후 실서버) | 배포 후 실행 |
+| **라이브 스모크** (`tools/live_smoke.py`, 배포 후 실서버) | **43/43** — 타이틀·버전 **1.2.0**·키아트 인라인·캠페인 딜·버리기 힌트·SCOOP 쇼다운 5장 하이라이트/골드 8장/라이벌 대사/정산 칩·**쇼다운 대조 `나 로열 플러시 vs 하이카드 상대`·`나 트립스 vs 원페어 상대` + 승자 네온(text-shadow·A 라임/B 마젠타) + A/B 태그**·배너·스테이지 클리어·유물 3택·스테이지 2 유물 바·진행 저장·금고 5×4·도감 9/5/27/22·새로고침 이어하기·오늘의 봄 팟 팝업·유물 미니 뱃지 3종·탭 설명 팝오버·휴지통 +500·4장 플러시+올인 불꽃 +35% 쇼다운·하이라이트·정산 칩·라이벌 레이즈 대사+칩·1.4초 숨김·**핸드 4 HUD `다음 핸드 SUPER` 예고**·**핸드 5 SUPER BOMB POT(앤티 200·보너스 +200·팟 600·스택 1600)**·**시작 배너 `SUPER BOMB POT! · 하우스 보너스 +200`+HUD 뱃지+POT `하우스 +200`**·**SUPER SCOOP 600×1.5=900**·**핸드 9 종료 배너 `다음 핸드 SUPER BOMB POT · 하우스 보너스 +300`**·**핸드 10 앤티 300/+300/팟 900**·**상대 SCOOP 패배 비교 `나 하이카드 vs 로열 플러시 상대`·`나 원페어 vs 트립스 상대`(상대 네온 강조)**·**AI 리버 표본 30(루키 ½팟 0.033 → 팟 0.233 → 올인급 0.50, 샤크 0.067 → 0.367 → 0.70, 매버릭 리버 팟 레이즈 0.667, 매버릭·챔피언 스쿱 방어 잼 > 루키)**·60fps·가로 오버플로 0·콘솔 에러 0·실패 요청 0 (`live_smoke.json`) |
 
 ## 배포
 
-- 라이브: **https://secretbasesys.github.io/bomb-pot-holdem/** (HTTP 200) — 저장소 `secretbasesys/bomb-pot-holdem` (public, `main`, Pages root·HTTPS)
-- 라이브 md5 `3aede93462ca29bed8b6391c1e64891b` = `work/bomb-pot-holdem/index.html` = `repo/index.html` = `/workspace/downloads/bomb-pot-holdem.html` (4자 일치, 954,274 B)
-- 아케이드 허브: `games.json` 맨 위 `bomb-pot-holdem` v1.1.0 `NEW`(총 32종), `thumbs/bomb-pot-holdem.webp` 960×540, 이전 `volt-pinball` NEW 해제 유지
-- 라이브 기준 대표 스크린샷: `shots/v110/v110_01_title.png` · `v110_02_discard_hints.png` · `v110_03_scoop_highlight.png` · `v110_04_result.png` · `v110_06_stage2_relicbar.png` · `v110_11_relic_fire_showdown.png` · `v110_12_rival_talk.png` (추가 `v110_05_draft`~`v110_13_thumb_raw`, `v110_14_hub.png`, 해상도별 `shots/v110/{W}x{H}_*.png`)
+- 라이브: **https://secretbasesys.github.io/bomb-pot-holdem/** (HTTP 200) — 저장소 `secretbasesys/bomb-pot-holdem` (public, `main`, Pages root·HTTPS), 최신 커밋 `0348d2b` + docs
+- 라이브 md5 `8972b3bffdbbfb857578a301e3fa48cd` = `work/bomb-pot-holdem/index.html` = `repo/index.html` = `/workspace/downloads/bomb-pot-holdem.html` (4자 일치, 970,549 B)
+- 아케이드 허브: `games.json` 맨 위 `bomb-pot-holdem` **v1.2.0** `NEW`(총 32종), `thumbs/bomb-pot-holdem.webp` 960×540, 이전 `volt-pinball` NEW 해제 유지
+- 라이브 기준 대표 스크린샷 (`shots/v120/`): **`v120_03_scoop_compare.png`**(쇼다운 나 vs 상대 족보 대조·SCOOP) · **`v120_13_super_bomb.png`**(SUPER BOMB POT 시작 배너·HUD 뱃지·POT 하우스 +200) · **`v120_14_super_scoop.png`**(SUPER 핸드 SCOOP 600×1.5=900) · **`v120_15_super_preview.png`**(핸드 9 종료 배너의 핸드 10 SUPER 예고) · **`v120_16_super_hand10.png`**(핸드 10 앤티 300·보너스 +300·팟 900) · **`v120_17_compare_rival_win.png`**(상대 SCOOP 패배 비교) (추가 `v120_01_title.png`~`v120_12_rival_talk.png`·`v120_18_thumb_raw.png`, 해상도별 `shots/v120/{W}x{H}_*.png` — QA 5해상도 스크린샷 포함 총 163장)
 
 ## 파일
 
