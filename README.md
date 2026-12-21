@@ -65,9 +65,9 @@
 
 ## 배포
 
-- 라이브: **https://secretbasesys.github.io/bomb-pot-holdem/** (HTTP 200) — 저장소 `secretbasesys/bomb-pot-holdem` (public, `main`, Pages root·HTTPS), 최신 커밋 `PENDING_DOCS`(docs) · `PENDING_CODE`(코드)
+- 라이브: **https://secretbasesys.github.io/bomb-pot-holdem/** (HTTP 200) — 저장소 `secretbasesys/bomb-pot-holdem` (public, `main`, Pages root·HTTPS), v1.3.0 커밋 `ec33377`(코드+README) · 이후 docs 커밋으로 README 갱신
 - 라이브 md5 `ec68c0c08c275e191ff13bcce690241e` = `work/bomb-pot-holdem/index.html` = `repo/index.html` = `/workspace/downloads/bomb-pot-holdem.html` (4자 일치, 983,795 B)
-- 아케이드 허브: `games.json` 맨 위 `bomb-pot-holdem` **v1.3.0** `NEW`(총 32종), `thumbs/bomb-pot-holdem.webp` 960×540
+- 아케이드 허브: `games.json` 맨 위 `bomb-pot-holdem` **v1.3.0** `NEW`(총 32종), `thumbs/bomb-pot-holdem.webp` 960×540, 허브 커밋 `32a3cfa` — 라이브 `games.json`에서 `v1.3.0 NEW 2026-12-21 10:00` 확인
 - 라이브 기준 대표 스크린샷 (`shots/v130/`): **`v130_03_scoop_compare.png`**(쇼다운 나 vs 상대 족보 대조·`winPop` 카드 비겹침·SCOOP) · **`v130_19_hand_log_stage1.png`**(스테이지 1 2핸드 SCOOP 기록 패널 — 카드 위에 겹치지 않고 뜬 대조 바 포함) · **`v130_20_speed2x_on.png`**(HUD `2×` 점등·2배속) · **`v130_22_log_5hands.png`**(최근 5핸드 기록·SUPER 뱃지) · **`v130_23_pause_menu.png`**(일시정지 메뉴 `📜 기록`·`2× 스피드`) · **`v130_24_pause_log.png`**(일시정지 위 기록 패널) · **`v130_01_title.png`**(타이틀) · **`v130_25_hub.png`**(라이브 허브 v1.3.0 카드) + `v130_18_thumb_raw.png`(썸네일 원본) · 해상도별 QA 스크린샷 `shots/v130/{W}x{H}_*.png`(5해상도)
 
 ## 파일
